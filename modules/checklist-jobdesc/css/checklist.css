@@ -1,0 +1,585 @@
+.checklist-toolbar {
+  background: #ffffff;
+  padding: 14px 18px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.outlet-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.outlet-btn {
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.outlet-btn.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.progress-wrapper {
+  min-width: 220px;
+  flex: 1;
+  max-width: 320px;
+}
+
+.progress-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  margin-bottom: 4px;
+  color: #334155;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #6495df;
+  transition: width 0.2s ease;
+}
+
+.checklist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-reset {
+  padding: 8px 12px;
+  background: #f59e0b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.btn-print {
+  padding: 8px 14px;
+  background: #059669;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.checklist-sheet {
+  background: #ffffff;
+  padding: 20px 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.doc-top-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  gap: 6px;
+}
+
+.doc-top-banner img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.doc-title-center {
+  text-align: center;
+  flex: 1;
+}
+
+.doc-title-center h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 0.03em;
+}
+
+.doc-title-center h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 3px 0 0 0;
+  color: #334155;
+}
+
+.doc-meta-box {
+  font-size: 0.84rem;
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.inline-fill {
+  display: inline-block;
+  min-width: 110px;
+  border-bottom: 1px dashed #64748b;
+  padding: 0 4px;
+  outline: none;
+}
+
+.doc-outlet-label {
+  font-weight: 800;
+  font-size: 0.95rem;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.81rem;
+}
+
+.task-table th, .task-table td {
+  border: 1px solid #1e293b;
+  padding: 5px 8px;
+  vertical-align: top;
+}
+
+.task-table th {
+  background: #FFE0CD;
+  color: #1e293b;
+  text-align: center;
+  font-weight: 700;
+}
+
+.center-cell {
+  text-align: center;
+  vertical-align: middle !important;
+}
+
+.chk-box {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #51e671;
+}
+
+.chk-box.not-yet {
+  accent-color: #dc2626;
+}
+
+.sig-section {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  font-size: 0.84rem;
+}
+
+.sig-space {
+  height: 55px;
+}
+
+.sig-name-input {
+  display: inline-block;
+  min-width: 140px;
+  border-bottom: 1px dashed #64748b;
+  margin-bottom: 4px;
+  padding: 2px 6px;
+  font-weight: 600;
+  color: #0f172a;
+  outline: none;
+  cursor: text;
+}
+
+.sig-name-input:empty::before {
+  content: attr(data-placeholder);
+  color: #94a3b8;
+  font-weight: 400;
+  font-size: 0.78rem;
+}
+
+.inline-date-input {
+  border: none;
+  border-bottom: 1px dashed #64748b;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.84rem;
+  color: #1e293b;
+  padding: 0 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .checklist-toolbar {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .outlet-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .outlet-btn {
+    padding: 9px 8px;
+    font-size: 0.8rem;
+    text-align: center;
+    min-height: 40px;
+  }
+
+  .progress-wrapper {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .checklist-actions {
+    width: 100%;
+  }
+
+  .checklist-actions button {
+    flex: 1 1 auto;
+    min-height: 40px;
+    font-size: 0.8rem;
+  }
+
+  .checklist-sheet {
+    padding: 12px 10px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .task-table {
+    min-width: 640px;
+  }
+
+  .doc-top-banner h2 {
+    font-size: 0.98rem;
+  }
+
+  .doc-top-banner h3 {
+    font-size: 0.82rem;
+  }
+
+  .chk-box {
+    width: 20px;
+    height: 20px;
+  }
+
+  .sig-section {
+    min-width: 640px;
+  }
+}
+
+/* Gaya ukur sementara sebelum cetak (identik dengan ukuran @media print) */
+.checklist-sheet.print-measuring {
+  width: 27.7cm !important;
+  max-width: 27.7cm !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  overflow: visible !important;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait {
+  width: 19cm !important;
+  max-width: 19cm !important;
+}
+
+.checklist-sheet.print-measuring .doc-top-banner {
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+  gap: 4px;
+}
+
+.checklist-sheet.print-measuring .doc-top-banner img {
+  height: 42px;
+}
+
+.checklist-sheet.print-measuring .doc-title-center h2 {
+  font-size: 1.05rem;
+}
+
+.checklist-sheet.print-measuring .doc-title-center h3 {
+  font-size: 0.85rem;
+}
+
+.checklist-sheet.print-measuring .doc-meta-box {
+  margin-bottom: 6px;
+  line-height: 1.45;
+  font-size: 0.78rem;
+}
+
+.checklist-sheet.print-measuring .doc-outlet-label {
+  font-size: 0.88rem;
+  margin-top: 2px;
+}
+
+.checklist-sheet.print-measuring .task-table {
+  font-size: 0.70rem;
+  line-height: 1.15;
+}
+
+.checklist-sheet.print-measuring .task-table th,
+.checklist-sheet.print-measuring .task-table td {
+  padding: 2.5px 5px;
+}
+
+.checklist-sheet.print-measuring .chk-box {
+  width: 12px;
+  height: 12px;
+}
+
+.checklist-sheet.print-measuring .sig-section {
+  margin: 12px auto 0 auto;
+  font-size: 0.76rem;
+}
+
+.checklist-sheet.print-measuring .sig-space {
+  height: 32px;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .doc-top-banner {
+  padding-bottom: 4px;
+  margin-bottom: 4px;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .doc-top-banner img {
+  height: 32px;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .doc-title-center h2 {
+  font-size: 0.92rem;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .doc-title-center h3 {
+  font-size: 0.76rem;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .doc-meta-box {
+  margin-bottom: 4px;
+  line-height: 1.25;
+  font-size: 0.70rem;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .doc-outlet-label {
+  font-size: 0.78rem;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .task-table {
+  font-size: 0.60rem;
+  line-height: 1.08;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .task-table th,
+.checklist-sheet.print-measuring.print-sky-portrait .task-table td {
+  padding: 1.2px 4px;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .chk-box {
+  width: 10px;
+  height: 10px;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .sig-section {
+  margin-top: 6px;
+  font-size: 0.70rem;
+}
+
+.checklist-sheet.print-measuring.print-sky-portrait .sig-space {
+  height: 22px;
+}
+
+@media print {
+  html, body {
+    width: 100%;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+
+  .module-section {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .inline-date-input::-webkit-calendar-picker-indicator {
+    display: none;
+    -webkit-appearance: none;
+  }
+
+  .checklist-sheet {
+    width: 100%;
+    max-width: 27.7cm;
+    height: auto !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible !important;
+    box-sizing: border-box;
+    zoom: var(--print-scale, 1);
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .checklist-sheet.print-sky-portrait {
+    max-width: 19cm;
+  }
+
+  .doc-top-banner {
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+    gap: 4px;
+  }
+
+  .doc-top-banner img {
+    height: 42px;
+  }
+
+  .doc-title-center h2 {
+    font-size: 1.05rem;
+  }
+
+  .doc-title-center h3 {
+    font-size: 0.85rem;
+  }
+
+  .doc-meta-box {
+    margin-bottom: 6px;
+    line-height: 1.45;
+    font-size: 0.78rem;
+  }
+
+  .doc-outlet-label {
+    font-size: 0.88rem;
+    margin-top: 2px;
+  }
+
+  .task-table {
+    width: 100%;
+    margin: 0 auto;
+    font-size: 0.70rem;
+    line-height: 1.15;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  .task-table th,
+  .task-table td {
+    padding: 2.5px 5px;
+  }
+
+  .task-table th {
+    background-color: #FFE0CD !important;
+  }
+
+  .chk-box {
+    width: 12px;
+    height: 12px;
+  }
+
+  .sig-section {
+    width: 100%;
+    margin: 12px auto 0 auto;
+    font-size: 0.76rem;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .sig-space {
+    height: 32px;
+  }
+
+  /* Penyesuaian khusus Sunshine (A4 Portrait) agar 44 baris tetap muat 1 halaman */
+  .checklist-sheet.print-sky-portrait .doc-top-banner {
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+  }
+
+  .checklist-sheet.print-sky-portrait .doc-top-banner img {
+    height: 32px;
+  }
+
+  .checklist-sheet.print-sky-portrait .doc-title-center h2 {
+    font-size: 0.92rem;
+  }
+
+  .checklist-sheet.print-sky-portrait .doc-title-center h3 {
+    font-size: 0.76rem;
+  }
+
+  .checklist-sheet.print-sky-portrait .doc-meta-box {
+    margin-bottom: 4px;
+    line-height: 1.25;
+    font-size: 0.70rem;
+  }
+
+  .checklist-sheet.print-sky-portrait .doc-outlet-label {
+    font-size: 0.78rem;
+  }
+
+  .checklist-sheet.print-sky-portrait .task-table {
+    font-size: 0.60rem;
+    line-height: 1.08;
+  }
+
+  .checklist-sheet.print-sky-portrait .task-table th,
+  .checklist-sheet.print-sky-portrait .task-table td {
+    padding: 1.2px 4px;
+  }
+
+  .checklist-sheet.print-sky-portrait .chk-box {
+    width: 10px;
+    height: 10px;
+  }
+
+  .checklist-sheet.print-sky-portrait .sig-section {
+    margin-top: 6px;
+    font-size: 0.70rem;
+  }
+
+  .checklist-sheet.print-sky-portrait .sig-space {
+    height: 22px;
+  }
+
+  .sig-name-input {
+    border-bottom: 1px solid #1e293b;
+  }
+
+  .sig-name-input:empty::before {
+    content: ""; /* Menyembunyikan teks petunjuk jika nama dibiarkan kosong saat cetak */
+  }
+}
